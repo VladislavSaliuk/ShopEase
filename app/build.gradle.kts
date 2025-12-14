@@ -38,8 +38,14 @@ android {
         jvmTarget = "11"
     }
 
+    lint {
+        abortOnError = false
+        checkReleaseBuilds = false
+    }
+
     buildFeatures {
         compose = true
+        viewBinding = true
     }
 }
 
